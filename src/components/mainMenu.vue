@@ -1,82 +1,202 @@
 <template>
-  <div class="mainmenu" style="position: absolute; width: 70vh; height: 61vh; right: 4%; top: 23%; perspective: 79px;">
-    <div class="mainmenubody" style="position: absolute; width: 38%; height: 43%; background: rgba(255, 255, 255, 0.02); right: 0%; top: 13%; transform: rotateY(-4deg);">
-      <div style="position: absolute; width: 101%; height: 31%; background: rgba(128, 255, 236, 0.62);">
-        <div style="position: absolute; height: 100%; width: 44%; background: rgba(0, 0, 0, 0.08); top: 0%; left: 0%;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" style="position: absolute; filter: invert(100%); left: 8%; right: 45%; height: 94%; opacity: 0.84;">
-            <path d="M472 64C489.7 64 504 78.3 504 96L600 96C617.7 96 632 110.3 632 128L632 224C632 241.7 617.7 256 600 256L504 256L504 544C504 561.7 489.7 576 472 576C454.3 576 440 561.7 440 544L440 96C440 78.3 454.3 64 472 64zM283.5 123.1L384 220L384 576L128 576C92.7 576 64 547.3 64 512L64 368L44.1 368C28.6 368 16 355.4 16 339.9C16 332.3 19.1 325 24.6 319.7L228.5 123.1C235.9 116 245.7 112 256 112C266.3 112 276.1 116 283.5 123.1zM232 320C218.7 320 208 330.7 208 344L208 392C208 405.3 218.7 416 232 416L280 416C293.3 416 304 405.3 304 392L304 344C304 330.7 293.3 320 280 320L232 320z"></path>
-          </svg>
-          <div style="position: absolute; background: rgba(0, 0, 0, 0.08); height: 100%; width: 90%; left: 0%;"></div>
-          <div style="position: absolute; background: rgba(0, 0, 0, 0.08); height: 100%; width: 77%; left: 0%;"></div>
-        </div>
-        <div style="position: absolute; font-family: font2; font-size: 3vh; font-weight: 900; left: 51%; top: 41%; color: rgba(255, 255, 255, 0.8);">Home</div>
-      </div>
-      <div style="position: absolute; width: 50%; height: 31%; top: 35%; left: -4%; background: rgb(105, 105, 105);"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" style="position: absolute; left: 59%; filter: invert(100%); opacity: 0.3; width: 43%; top: 29%;">
-          <path d="M416 64C433.7 64 448 78.3 448 96L448 128L480 128C515.3 128 544 156.7 544 192L544 480C544 515.3 515.3 544 480 544L160 544C124.7 544 96 515.3 96 480L96 192C96 156.7 124.7 128 160 128L192 128L192 96C192 78.3 206.3 64 224 64C241.7 64 256 78.3 256 96L256 128L384 128L384 96C384 78.3 398.3 64 416 64zM438 225.7C427.3 217.9 412.3 220.3 404.5 231L285.1 395.2L233 343.1C223.6 333.7 208.4 333.7 199.1 343.1C189.8 352.5 189.7 367.7 199.1 377L271.1 449C276.1 454 283 456.5 289.9 456C296.8 455.5 303.3 451.9 307.4 446.2L443.3 259.2C451.1 248.5 448.7 233.5 438 225.7z"></path>
-        </svg>
-        <div style="position: absolute; left: 7%; top: 17%; width: 2%; height: 64%; background: rgb(101, 180, 168);"></div>
-        <div style="position: absolute; font-size: 1.8vh; font-family: font11; left: 12%; top: 4%; color: rgb(101, 180, 168);">EVENTINFO</div>
-        <div style="position: absolute; font-size: 1.8vh; font-family: font2; left: 13%; top: 25%; color: rgb(225, 241, 238);">EVENT</div>
-        <div style="position: absolute; font-size: 1.8vh; font-family: font2; left: 13%; top: 49%; color: rgb(225, 241, 238);">INFO</div>
-      </div>
-      <div style="position: absolute; width: 50%; height: 31%; top: 35%; left: 49%; background: rgb(105, 105, 105);"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" style="position: absolute; left: 59%; filter: invert(100%); opacity: 0.3; width: 37%; top: 34%;">
-          <path d="M480 272C503.7 272 525.6 279.3 543.7 291.9C536.9 164.9 425 64 288 64C146.6 64 32 171.5 32 304C32 358.3 51.2 408.3 83.6 448.5L34.8 540.8C30 549.8 31.5 560.8 38.4 568.3C45.3 575.8 56.2 578.1 65.5 574.1L183.9 523.4C211.1 534.8 240.8 541.8 272 543.6C272.1 524.7 276.9 505.6 287 488.1C304.1 458.4 332.8 439.6 364 433.9L373.2 417.9C369.8 407.2 368 395.9 368 384.1C368 322.2 418.1 272.1 480 272.1zM328.6 512C310.9 542.6 321.4 581.7 352 599.4C382.6 617.1 421.7 606.6 439.4 576C440.9 573.4 442.2 570.7 443.3 568L516.6 568C517.7 570.7 519 573.4 520.5 576C538.2 606.6 577.3 617.1 607.9 599.4C638.5 581.7 649 542.6 631.3 512C617.9 488.8 592.2 477.2 567.3 480.6L549.7 449.9C538.7 461.6 524.7 470.5 509.1 475.5L525.6 504.4C521.8 509.2 518.8 514.4 516.6 520L443.2 520C441 514.4 437.9 509.2 434.2 504.4L467.2 446.7C471.3 447.5 475.6 448 480 448C515.3 448 544 419.3 544 384C544 348.7 515.3 320 480 320C444.7 320 416 348.7 416 384C416 397.4 420.1 409.8 427.2 420.1L392.6 480.6C367.6 477.2 342 488.9 328.6 512z"></path>
-        </svg>
-        <div style="position: absolute; left: 7%; top: 17%; width: 2%; height: 64%; background: rgb(101, 180, 168);"></div>
-        <div style="position: absolute; font-size: 1.8vh; font-family: font11; left: 12%; top: 4%; color: rgb(101, 180, 168);">SOCIAL</div>
-        <div style="position: absolute; font-size: 1.8vh; font-family: font2; left: 13%; top: 25%; color: rgb(225, 241, 238);">Social</div>
-      </div>
-      <div style="position: absolute;width: 26.3vh;height: 8vh;top: 71%;left: 1%;overflow: hidden;background: rgb(32 91 82);"><img src="/public/grad.jpg" style="position: absolute; width: 233%; top: 0%; left: -14%; filter: grayscale(100%) contrast(123%) brightness(68%); mix-blend-mode: screen;"></div>
-      <div style="position: absolute; width: 8vh; height: 8vh; top: 71%; left: -1%; background: rgba(255, 0, 0, 0); mix-blend-mode: screen;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" style="position: absolute; width: 69%; top: 13%; opacity: 0.8; left: 10%; filter: invert(100%);">
-          <path d="M64 416L64 192C64 139 107 96 160 96L480 96C533 96 576 139 576 192L576 416C576 469 533 512 480 512L360 512C354.8 512 349.8 513.7 345.6 516.8L230.4 603.2C226.2 606.3 221.2 608 216 608C202.7 608 192 597.3 192 584L192 512L160 512C107 512 64 469 64 416z"></path>
-        </svg>
-        <div style="position: absolute; top: 14%; left: 27%; font-size: 2.2vh; font-family: font5; font-weight: 900; color: black;">QA</div>
-      </div>
-      <div style="position:absolute;width:0.2vh;height:5.4vh;top:76%;left:25%;background: rgb(0 255 255 / 68%);"></div>
-      <div style="position:absolute;width:20vh;height:8vh;top:70%;left:28%;background:rgba(255, 0, 0, 0);mix-blend-mode:screen;">
-        <div style="position:absolute;width:59%;height:29%;background: #ffffff;color:black;top:80%;left: 41%;">
-          <div style="position:absolute;left: 1%;bottom: -22%;font-size: 1.7vh;font-family: font5;font-weight:900;">News</div>
-        </div>
-      </div>
-      <div style="position:absolute;left:28%;height:18%;width:68%;font-size: 1.3vh;font-family: font10;color: #ffffff;top:76%;overflow:auto;font-weight:900;">rdhfjgks sg yuhgyu yuiguyi gyuiug yyug iguigi guiggu uygiugug giugirdhfjgks sg yuhgyu yuiguyi gyuiug yyug iguigi guiggu uygiugug giugirdhfjgks sg yuhgyu yuiguyi gyuiug yyug iguigi guiggu uygiugug giugirdhfjgks sg yuhgyu yuiguyi gyuiug yyug iguigi guiggu uygiugug giugirdhfjgks sg yuhgyu yuiguyi gyuiug yyug iguigi guiggu uygiugug giugi</div>
+  <div class="mainmenu" style="position: absolute; width: 50vh; right: 8%; top: 23%; transform: rotateY(-5deg) translateZ(8vh); filter: drop-shadow(rgba(100, 100, 100, 0.6) 0.9vh 0.7vh 0.3vh); transition: height 0.5s cubic-bezier(1, 0.02, 0.17, 1)" :style="{ height: isTourist ? '0vh' : '61vh' }">
+    <div class="topContainer" style="position: absolute; width: 100%; height: 61vh">
+      <img class='smbtnHover' src="/public/ChatGPT%20Image%202026%E5%B9%B45%E6%9C%887%E6%97%A5%2023_56_55.png" style="position: absolute; top: -11%; width: 8%;  transform: rotateY(180deg);cursor:pointer; " />
+      <img class='smbtnHover' src="/public/ChatGPT%20Image%202026%E5%B9%B45%E6%9C%888%E6%97%A5%2000_32_25.png" style="position: absolute; top: -10.4%; transform: rotateY(180deg); cursor:pointer; left: 8%; mix-blend-mode: screen; height: 5.3%; width: 10%" />
+      <img class='smbtnHover' @click.stop="
+            setConfirm(
+              'Switch to tablet/pc mode',
+              'The website will reload into a different mode.',
+              () => {
+                setMobile();
+              },
+              () => {
+                return
+              }
+            );" src="/public/May_12_2026_08_20_19_PM.png" style="position: absolute; top: -10.7%;  transform: rotateY(180deg); left: 18%; cursor:pointer; width: 7.4%" />
+      <div style="position: absolute; width: 100%; height: 0.1vh; background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%); top: -4%"></div>
+      <div v-if="!isTourist" style="position: absolute; width: 100%; height: 0.1vh; background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%); bottom: 25%"></div>
     </div>
-    <div style="position: absolute; width: 22.5%; height: 5.8%; background: rgba(101, 180, 168, 0); left: 71%; top: 16%; overflow: hidden; transform: translateZ(1.2vh) rotateY(-4deg); filter: drop-shadow(rgba(200, 200, 200, 0.5) 10px 10px 2.4px);"><img src="/public/mmexport1765092087141.jpg" style="position: absolute; top: -56%; height: 219%; left: -11%; mix-blend-mode: multiply;"></div>
+    <div style="position: absolute; width: 100%; height: 100%; overflow: hidden">
+      <div class="welcomePage btnHover" style="position: absolute; width: 79%; height: 20%; background: #262626; top: 6%; left: 11%;cursor: pointer">
+        <div style="position: absolute; width: 100%; height: 100%; top: 0%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden"><img style="position: absolute; height: 462%; top: -2%; left: -42%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; mix-blend-mode: screen" src="/public/bd813a5f-e472-4298-902c-055a99f60377.png" /></div>
+        <div style="position: absolute; width: 31%; height: 9%; top: -2%; left: 24%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900">WELCOME</div>
+        <div style="position: absolute; width: 31%; height: 9%; top: 28%; left: 24%; font-size: 2.1vh; font-family: font9; color: white">欢迎</div>
+        <div style="position: absolute; width: 144%; height: 9%; bottom: 36.2%; left: 0%; font-size: 4.8vh; font-family: font9; color: #ffffff14">ARKNIGHTS ONLY</div>
+        <div style="position: absolute; width: 31%; height: 102%; background: #ffffff8a; top: -17%; left: -9%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900">
+          <div style="position: absolute; width: 31%; height: 102%; background: #ffffff47; top: -17%; left: -9%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900"></div>
+          <div style="position: absolute; width: 31%; height: 102%; top: 29%; left: -9%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900">Days</div>
+          <div style="position: absolute; width: 31%; height: 102%; top: 6%; left: -8%; font-size: 3.4vh; font-family: font9; color: #2196f3; font-weight: 900; text-align: right">{{ daysLeftUntilSep5 }}</div>
+          <div style="position: absolute; width: 31%; height: 102%; top: -17%; left: -9%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900">REMAINING</div>
+        </div>
+      </div>
+      <div style="position: absolute; width: 94%; height: 20%; background: #262626; top: 53%; left: 4%">
+        <div style="position: absolute; width: 0.2%; height: 88%; top: 7%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden; background: linear-gradient(0deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 50%, rgba(255, 255, 255, 0) 100%); left: 48%; "></div>
+        <div
+          class="shop btnHover"
+          @click="
+            setLoading();
+            setConfirm(
+              'Not Implemented',
+              'This feature is not yet implemented.',
+              () => {
+                setunLoading();
+              },
+              null
+            );
+          "
+          style="position: absolute; width: 34%; height: 20%; background: rgb(83 83 83); top: 35%; left: 57%;cursor: pointer"
+        >
+          <img src="/public/ChatGPT Image 2026年5月12日 20_54_13.png" style="position: absolute; top: -179%; left: -23%; height: 492%; mix-blend-mode: screen" />
+          <div style="position: absolute; width: 31%; height: 9%; top: -21%; left: 116%; font-size: 3.4vh; font-family: font9; color: rgba(255, 255, 255, 0.14); font-weight: 900; transform: rotateZ(90deg)">Merch</div>
+          <div style="position: absolute; width: 90%; height: 9%; top: -130%; left: 28%; font-size: 4.1vh; font-family: font9; color: white">采购</div>
+          <div style="position: absolute; width: 90%; height: 9%; top: 33%; left: 54%; font-size: 4.1vh; font-family: font9; color: white">中心</div>
+        </div>
+        <div
+          class="ticket btnHover"
+          @click="
+            setLoading();
+            setConfirm(
+              'Not Implemented',
+              'This feature is not yet implemented.',
+              () => {
+                setunLoading();
+              },
+              null
+            );
+          "
+          style="position: absolute; width: 30%; height: 20%; background: #262626; top: 29%; left: 6% ;cursor: pointer"
+        >
+          <div style="position: absolute; width: 121%; height: 100%; top: 0%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden; background: linear-gradient(45deg, rgba(87, 87, 87, 1) 0%, rgba(255, 255, 255, 1) 100%)"></div>
+          <div style="position: absolute; width: 31%; height: 9%; top: 97%; left: -1%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900">TICKETING</div>
+          <div style="position: absolute; width: 31%; height: 9%; top: 49%; left: -1%; font-size: 2.1vh; font-family: font9; color: white">购票</div>
+        </div>
+      </div>
+      <div
+        class="location btnHover"
+        @click="
+          setLoading();
+          setConfirm(
+            'Not Implemented',
+            'This feature is not yet implemented.',
+            () => {
+              setunLoading();
+            },
+            null
+          );
+        "
+        style="position: absolute; width: 34%; height: 20%; background: #262626; top: 29%; left: 4%;cursor: pointer"
+      >
+        <div style="position: absolute; width: 100%; height: 100%; top: 0%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden; background: linear-gradient(45deg, rgb(0 0 0) 0%, rgb(0 0 0) 100%)"><img src="/public/ChatGPT%20Image%202026%E5%B9%B45%E6%9C%886%E6%97%A5%2017_13_55.png" style="position: absolute; width: 371%; mix-blend-mode: screen; opacity: 0.3; left: -65%" /></div>
+        <div style="position: absolute; width: 53%; height: 100%; top: 2%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden"><img src="/public/ChatGPT%20Image%202026%E5%B9%B45%E6%9C%886%E6%97%A5%2022_00_35.png" style="position: absolute; width: 117%; mix-blend-mode: screen; left: -21%" /></div>
+        <div style="position: absolute; width: 31%; height: 43%; top: 16%; left: 59%; font-size: 3.4vh; font-family: font9; color: #f70000; font-weight: 900; mix-blend-mode: multiply; filter: invert(100%)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M128 252.6C128 148.4 214 64 320 64C426 64 512 148.4 512 252.6C512 371.9 391.8 514.9 341.6 569.4C329.8 582.2 310.1 582.2 298.3 569.4C248.1 514.9 127.9 371.9 127.9 252.6zM320 320C355.3 320 384 291.3 384 256C384 220.7 355.3 192 320 192C284.7 192 256 220.7 256 256C256 291.3 284.7 320 320 320z"></path></svg>
+        </div>
+        <div style="position: absolute; width: 31%; height: 9%; top: 66%; left: 3%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900">LOCATION</div>
+        <div style="position: absolute; width: 31%; height: 9%; top: 54%; left: 72%; font-size: 2.1vh; font-family: font9; color: white">地点</div>
+      </div>
+      <div
+        class="schedule btnHover"
+        @click="
+          setLoading();
+          setConfirm(
+            'Not Implemented',
+            'This feature is not yet implemented.',
+            () => {
+              setunLoading();
+            },
+            null
+          );
+        "
+        style="position: absolute; width: 34%; height: 20%; background: #262626; top: 29%; left: 43%;cursor: pointer"
+      >
+        <div style="position: absolute; width: 100%; height: 100%; top: 0%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden; background: linear-gradient(45deg, rgb(0 0 0) 0%, rgb(0 0 0) 100%)"><img src="/public/ChatGPT%20Image%202026%E5%B9%B45%E6%9C%886%E6%97%A5%2017_13_55.png" style="position: absolute; width: 371%; mix-blend-mode: screen; opacity: 0.3" /></div>
+        <div style="position: absolute; width: 57%; height: 100%; top: 2%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden"><img src="/public/JET_32_GlowReady_Main_x.png" style="position: absolute; width: 92%; mix-blend-mode: difference; left: -21%" /><img src="/public/JET_32_GlowReady_Main_x.png" style="position: absolute; width: 58%; mix-blend-mode: difference; left: 43%" /></div>
+        <div style="position: absolute; width: 31%; height: 43%; top: 16%; left: 59%; font-size: 3.4vh; font-family: font9; color: #f70000; font-weight: 900; mix-blend-mode: multiply; filter: invert(100%)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M128 252.6C128 148.4 214 64 320 64C426 64 512 148.4 512 252.6C512 371.9 391.8 514.9 341.6 569.4C329.8 582.2 310.1 582.2 298.3 569.4C248.1 514.9 127.9 371.9 127.9 252.6zM320 320C355.3 320 384 291.3 384 256C384 220.7 355.3 192 320 192C284.7 192 256 220.7 256 256C256 291.3 284.7 320 320 320z"></path></svg>
+        </div>
+        <div style="position: absolute; width: 31%; height: 9%; top: 66%; left: 3%; font-size: 3.3vh; font-family: font9; color: white; font-weight: 900">SCHEDULE</div>
+        <div style="position: absolute; width: 31%; height: 9%; top: 54%; left: 74%; font-size: 2.1vh; font-family: font9; color: white">日程</div>
+      </div>
+    </div>
+    <div
+      @click.stop="
+        setTourist();
+        iskvExplored = true;
+      "
+      id="collapse"
+      class="btnHover"
+      style="position: absolute; width: 34%; height: 6vh; background: #262626; top: 77%; left: 64%; cursor: pointer"
+    >
+      <div style="position: absolute; width: 100%; height: 100%; top: 0%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden; background: linear-gradient(45deg, rgba(87, 87, 87, 1) 0%, rgba(255, 255, 255, 1) 100%)"></div>
+      <div style="position: absolute; width: 31%; height: 9%; top: 36%; left: -4%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900">{{ isTourist ? "expand" : "collapse" }}</div>
+      <div style="position: absolute; width: 31%; height: 9%; top: 12%; left: -4%; font-size: 2.1vh; font-family: font9; color: white">{{ isTourist ? "展开" : "收起" }}</div>
+      <div style="position: absolute; width: 82%; height: 9%; top: 12%; left: 29%; font-size: 2.1vh; font-family: font5; color: #0000005c">F = m x g</div>
+      <img src="/public/JET_32_GlowReady_Main_x.png" style="position: absolute; height: 45%; filter: saturate(0) invert(100%); right: 1%; bottom: 42%; opacity: 1.5" /><img src="/public/JET_32_GlowReady_Main_x.png" style="position: absolute; height: 45%; filter: saturate(0) invert(100%); right: 1%; bottom: 32%; opacity: 0.5" /><img src="/public/JET_32_GlowReady_Main_x.png" style="position: absolute; height: 45%; filter: saturate(0) invert(100%); right: 1%; bottom: 22%; opacity: 0.5" />
+      <div style="position: absolute; top: -13%; left: 21%; width: 5.6%; height: 3.4%">
+        <gem v-if="!iskvExplored" />
+      </div>
+    </div>
   </div>
 </template>
 <script>
-import { mapActions, mapState } from 'pinia'
-import { useUserStore } from '../stores/store'
+import { mapActions, mapState } from "pinia";
+import { setMobile, useUserStore } from "../stores/store";
+import gem from "../components/gem.vue";
 
 //const text = ref('# Hello Editor');
 
 export default {
-  components: {},
+  components: {
+    gem,
+  },
 
   data() {
     return {
-      shownQAID: false,
-      isReadQuestion: false,
-    }
+      iskvExplored: false,
+      // Updated every animation frame
+      nowMs: Date.now(),
+    };
   },
 
   computed: {
-    ...mapState(useUserStore, ['stateDump']),
+    ...mapState(useUserStore, ["stateDump", "isTourist"]),
+    sep5TargetMs() {
+      // September 5, 2026, 00:00:00 local time
+      // JS month is 0-indexed, so September = 8
+      return new Date(2026, 8, 5, 0, 0, 0, 0).getTime();
+    },
 
-    compileLastTurns() { },
+    msLeftUntilSep5() {
+      return Math.max(0, this.sep5TargetMs - this.nowMs);
+    },
+
+    daysLeftUntilSep5() {
+      const msPerDay = 1000 * 60 * 60 * 24;
+      return Math.ceil(this.msLeftUntilSep5 / msPerDay);
+    },
   },
 
   methods: {
-    ...mapActions(useUserStore, ['sendchat', 'getUsername']),
+    ...mapActions(useUserStore, ["setLoading", "setunLoading", "setConfirm", "setTourist", "setMobile"]),
   },
 
-  mounted() { },
+  mounted() {},
 
-  updated() { },
-}
+  updated() {},
+};
 </script>
 <style>
-.psPanel {
-  overflow-y: scroll;
-  -webkit-overflow-scrolling: touch;
-  touch-action: auto !important;
+.btnHover:hover {
+  filter: brightness(1.3);
+}
+
+.smbtnHover:hover {
+  background:white;
+  filter: invert(0) brightness(1) grayscale(1);
+}
+
+.smbtnHover {
+  filter: invert(1) brightness(2);
 }
 </style>

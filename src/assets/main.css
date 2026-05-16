@@ -89,3 +89,11 @@
     font-family: font12;
     src: url('/fonts/Iceberg-Regular.ttf');
 }
+@font-face {
+    font-family: font13;
+    src: url('/fonts/enhanced_dot_digital-7.ttf');
+}
+@font-face {
+    font-family: font14;
+    src: url('/fonts/DS-DIGIT.TTF');
+}
