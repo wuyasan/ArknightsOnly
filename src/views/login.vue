@@ -4,6 +4,7 @@ import { useUserStore } from "../stores/store";
 import mainMenu from "../components/mainMenu.vue"; // Adjust the path if necessary
 import location from "./location.vue";
 import welcome from "./welcomePage.vue";
+import informationPage from "./informationPage.vue";
 import mobilewelcome from "./mobile_welcome.vue";
 
 import visloading from "../components/visLoading.vue";
@@ -14,6 +15,7 @@ export default {
   components: {
     mobilewelcome,
     visConfirmation,
+    informationPage,
     welcome,
     visloading,
   },

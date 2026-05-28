@@ -18,7 +18,7 @@
       <div v-if="!isTourist" style="position: absolute; width: 100%; height: 0.1vh; background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%); bottom: 25%"></div>
     </div>
     <div style="position: absolute; width: 100%; height: 100%; overflow: hidden">
-      <div class="welcomePage btnHover" style="position: absolute; width: 79%; height: 20%; background: #262626; top: 6%; left: 11%;cursor: pointer">
+      <div class="welcomePage btnHover" @click.stop="setWindow('information')" style="position: absolute; width: 79%; height: 20%; background: #262626; top: 6%; left: 11%;cursor: pointer">
         <div style="position: absolute; width: 100%; height: 100%; top: 0%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; overflow: hidden"><img style="position: absolute; height: 462%; top: -2%; left: -42%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900; mix-blend-mode: screen" src="/public/bd813a5f-e472-4298-902c-055a99f60377.png" /></div>
         <div style="position: absolute; width: 31%; height: 9%; top: -2%; left: 24%; font-size: 3.4vh; font-family: font9; color: white; font-weight: 900">WELCOME</div>
         <div style="position: absolute; width: 31%; height: 9%; top: 28%; left: 24%; font-size: 2.1vh; font-family: font9; color: white">欢迎</div>
@@ -178,7 +178,7 @@ export default {
   },
 
   methods: {
-    ...mapActions(useUserStore, ["setLoading", "setunLoading", "setConfirm", "setTourist", "setMobile"]),
+    ...mapActions(useUserStore, ["setLoading", "setunLoading", "setConfirm", "setTourist", "setMobile", "setWindow",]),
   },
 
   mounted() {},
